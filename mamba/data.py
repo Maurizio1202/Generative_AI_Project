@@ -94,7 +94,7 @@ def get_celeba_loader(batch_size, root_folder='./data/celeba'):
 
     dataset = CustomCelebADataset(root_dir=root_folder, transform=transform)
 
-    loader = DataLoader(dataset, batch_size=batch_size, shuffle=True, drop_last=True, num_workers=2) # pin_memory=True se hai GPU
+    loader = DataLoader(dataset, batch_size=batch_size, shuffle=True, drop_last=True, num_workers=0) # pin_memory=True se hai GPU
     return loader
 
 def image_to_patches(images):
