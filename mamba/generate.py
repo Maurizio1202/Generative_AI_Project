@@ -66,11 +66,15 @@ def main():
         y = int(sys.argv[3])
         generate_face(m, s, y, f'face_m{m}_s{s}_y{y}.png')
     else:
-        print("Usage: python generate.py <male 0/1> <smiling 0/1> <young 0/1>")
-        print("Example generating 4 variations:")
+        print("Usage: generate all the combinations of attributes")
+        print("Example generating 8 variations:")
         generate_face(1, 1, 1, 'man_smiling_young.png')
-        generate_face(0, 1, 1, 'woman_smiling_young.png')
+        generate_face(1, 1, 0, 'man_smiling_old.png')
+        generate_face(1, 0, 1, 'man_serious_young.png')
         generate_face(1, 0, 0, 'man_serious_old.png')
+        generate_face(0, 1, 1, 'woman_smiling_young.png')
+        generate_face(0, 1, 0, 'woman_smiling_old.png')
+        generate_face(0, 0, 1, 'woman_serious_young.png')
         generate_face(0, 0, 0, 'woman_serious_old.png')
 
 if __name__ == '__main__':
