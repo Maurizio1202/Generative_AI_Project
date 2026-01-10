@@ -14,7 +14,7 @@ def train_diffusion():
     # 1. Carica VAE e congela i pesi
     vae = VAE().to(config.DEVICE)
     if os.path.exists(config.VAE_WEIGHTS_PATH):
-        vae.load_state_dict(torch.load(config.VAE_WEIGHTS_PATH, map_location=config.DEVICE))
+        vae.load_state_dict(torch.load(config.VAE_WEIGHTS_PATH, map_location=config.DEVICE, weights_only=True))
         print("VAE weights loaded.")
     else:
         raise FileNotFoundError("Devi prima eseguire train_vae.py!")
@@ -55,7 +55,7 @@ def train_diffusion():
             # D. Processo Diffusione Standard
             t = diffusion.sample_timesteps(images.shape[0])
             # Normalizzazione tempo
-            t_input = t 
+            t_input = t.float() / diffusion.noise_steps
             
             x_t, noise = diffusion.noise_images(z, t)
             

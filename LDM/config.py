@@ -1,10 +1,11 @@
 import torch
 
 # Percorsi e Hardware
-DATASET_PATH = "./data"  # Modifica con il tuo percorso
+DATASET_PATH = '/home/pfoggia/GenerativeAI/CELEBA/celeba'  # Modifica con il tuo percorso
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
-VAE_WEIGHTS_PATH = "vae_best.pth"
-DIFFUSION_WEIGHTS_PATH = "diffusion_best.pth"
+VAE_WEIGHTS_PATH = "./LDM/checkpoint_vae/vae_best.pth"
+DIFFUSION_WEIGHTS_PATH = "./LDM/checkpoint_diffusion/diffusion_best.pth"
+OUTPUT_DIR = "./LDM/generated_results"
 
 # Dimensioni Immagine
 IMAGE_SIZE = 64
@@ -20,9 +21,10 @@ LATENT_SCALE_FACTOR = 0.18215
 
 # Iperparametri Training
 BATCH_SIZE = 64
+NUM_WORKERS = 4
 VAE_LR = 1e-3        # Learning rate per VAE
 DIFFUSION_LR = 3e-4  # Learning rate per U-Net
-EPOCHS_VAE = 20      # Stage 1
+EPOCHS_VAE = 50      # Stage 1
 EPOCHS_DIFFUSION = 100 # Stage 2 (richiede più tempo)
 
 # Condizionamento (CelebA Attributes)

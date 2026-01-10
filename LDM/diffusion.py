@@ -29,7 +29,7 @@ class Diffusion:
             x = torch.randn((n, config.LATENT_CHANNELS, config.LATENT_SIZE, config.LATENT_SIZE)).to(self.device)
             
             for i in reversed(range(1, self.noise_steps)):
-                t = (torch.ones(n) * i).long().to(self.device).unsqueeze(1).float() / self.noise_steps
+                t = (torch.ones(n) * i).long().to(self.device).float() / self.noise_steps
                 
                 # --- CLASSIFIER-FREE GUIDANCE STEP  ---
                 # 1. Predizione condizionata (con le label vere)
