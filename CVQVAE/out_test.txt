@@ -1,0 +1,18 @@
+Configurazione CVQ-VAE caricata. Device: cuda
+Avvio Test Multiplo (x5). Output in: CVQVAE/test_results
+Caricamento attributi da TXT in corso...
+Letto file TXT. Totale righe: 202599
+Dataset caricato! 202599 immagini.
+Caricamento pesi da: CVQVAE/checkpoints/cvqvae_epoch_100.pth
+Inizio generazione di 5 immagini di test...
+--- Elaborazione Set 1/5 ---
+Risultato salvato in: CVQVAE/test_results/test_results_1.png
+--- Elaborazione Set 2/5 ---
+Risultato salvato in: CVQVAE/test_results/test_results_2.png
+--- Elaborazione Set 3/5 ---
+Risultato salvato in: CVQVAE/test_results/test_results_3.png
+--- Elaborazione Set 4/5 ---
+Risultato salvato in: CVQVAE/test_results/test_results_4.png
+--- Elaborazione Set 5/5 ---
+Risultato salvato in: CVQVAE/test_results/test_results_5.png
+Test completato.

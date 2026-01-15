@@ -1,0 +1,617 @@
+Avvio CVQ-VAE (Condizionale). Output in: CVQVAE/
+Caricamento attributi da TXT in corso (Python nativo)...
+Letto file TXT. Totale righe: 202599
+Dataset caricato! 202599 immagini.
+Ricerca intelligente di 8 esempi variegati nel dataset...
+Trovata combinazione: 110
+Trovata combinazione: 011
+Trovata combinazione: 111
+Trovata combinazione: 001
+Trovata combinazione: 101
+Trovata combinazione: 100
+Trovata combinazione: 010
+Trovata combinazione: 000
+Batch fisso intelligente creato con 8 immagini variegate.
+Modello CVQ-VAE pronto. Training per 100 epoche con configurazione High-Res.
+--- Epoch 1/100 ---
+   Batch 500 | Loss: 0.0136 | Recon: 0.0060 | VQ: 0.0076
+   Batch 1000 | Loss: 0.0102 | Recon: 0.0040 | VQ: 0.0062
+   Batch 1500 | Loss: 0.0088 | Recon: 0.0031 | VQ: 0.0058
+Epoch 1 completata. Avg Loss: 0.15238
+Snapshot salvato: CVQVAE/results/epoch_1.png
+--- Epoch 2/100 ---
+   Batch 500 | Loss: 0.0088 | Recon: 0.0031 | VQ: 0.0057
+   Batch 1000 | Loss: 0.0079 | Recon: 0.0031 | VQ: 0.0049
+   Batch 1500 | Loss: 0.0081 | Recon: 0.0025 | VQ: 0.0056
+Epoch 2 completata. Avg Loss: 0.00865
+Snapshot salvato: CVQVAE/results/epoch_2.png
+--- Epoch 3/100 ---
+   Batch 500 | Loss: 0.0088 | Recon: 0.0033 | VQ: 0.0055
+   Batch 1000 | Loss: 0.0087 | Recon: 0.0029 | VQ: 0.0058
+   Batch 1500 | Loss: 0.0073 | Recon: 0.0022 | VQ: 0.0051
+Epoch 3 completata. Avg Loss: 0.00952
+Snapshot salvato: CVQVAE/results/epoch_3.png
+--- Epoch 4/100 ---
+   Batch 500 | Loss: 0.0079 | Recon: 0.0025 | VQ: 0.0054
+   Batch 1000 | Loss: 0.0083 | Recon: 0.0025 | VQ: 0.0058
+   Batch 1500 | Loss: 0.0078 | Recon: 0.0024 | VQ: 0.0054
+Epoch 4 completata. Avg Loss: 0.00825
+Snapshot salvato: CVQVAE/results/epoch_4.png
+--- Epoch 5/100 ---
+   Batch 500 | Loss: 0.0079 | Recon: 0.0026 | VQ: 0.0052
+   Batch 1000 | Loss: 0.0086 | Recon: 0.0028 | VQ: 0.0058
+   Batch 1500 | Loss: 0.0077 | Recon: 0.0024 | VQ: 0.0053
+Epoch 5 completata. Avg Loss: 0.00806
+Snapshot salvato: CVQVAE/results/epoch_5.png
+--- Epoch 6/100 ---
+   Batch 500 | Loss: 0.0083 | Recon: 0.0025 | VQ: 0.0058
+   Batch 1000 | Loss: 0.0075 | Recon: 0.0022 | VQ: 0.0053
+   Batch 1500 | Loss: 0.0073 | Recon: 0.0023 | VQ: 0.0050
+Epoch 6 completata. Avg Loss: 0.00768
+Snapshot salvato: CVQVAE/results/epoch_6.png
+--- Epoch 7/100 ---
+   Batch 500 | Loss: 0.0074 | Recon: 0.0023 | VQ: 0.0052
+   Batch 1000 | Loss: 0.0074 | Recon: 0.0022 | VQ: 0.0052
+   Batch 1500 | Loss: 0.0076 | Recon: 0.0023 | VQ: 0.0053
+Epoch 7 completata. Avg Loss: 0.00744
+Snapshot salvato: CVQVAE/results/epoch_7.png
+--- Epoch 8/100 ---
+   Batch 500 | Loss: 0.0086 | Recon: 0.0027 | VQ: 0.0059
+   Batch 1000 | Loss: 0.0080 | Recon: 0.0023 | VQ: 0.0057
+   Batch 1500 | Loss: 0.0077 | Recon: 0.0024 | VQ: 0.0053
+Epoch 8 completata. Avg Loss: 0.00725
+Snapshot salvato: CVQVAE/results/epoch_8.png
+--- Epoch 9/100 ---
+   Batch 500 | Loss: 0.0076 | Recon: 0.0023 | VQ: 0.0053
+   Batch 1000 | Loss: 0.0071 | Recon: 0.0020 | VQ: 0.0050
+   Batch 1500 | Loss: 0.0068 | Recon: 0.0021 | VQ: 0.0047
+Epoch 9 completata. Avg Loss: 0.00710
+Snapshot salvato: CVQVAE/results/epoch_9.png
+--- Epoch 10/100 ---
+   Batch 500 | Loss: 0.0068 | Recon: 0.0020 | VQ: 0.0047
+   Batch 1000 | Loss: 0.0070 | Recon: 0.0021 | VQ: 0.0049
+   Batch 1500 | Loss: 0.0069 | Recon: 0.0020 | VQ: 0.0049
+Epoch 10 completata. Avg Loss: 0.00700
+Snapshot salvato: CVQVAE/results/epoch_10.png
+--- Epoch 11/100 ---
+   Batch 500 | Loss: 0.0069 | Recon: 0.0021 | VQ: 0.0048
+   Batch 1000 | Loss: 0.0064 | Recon: 0.0021 | VQ: 0.0043
+   Batch 1500 | Loss: 0.0064 | Recon: 0.0020 | VQ: 0.0044
+Epoch 11 completata. Avg Loss: 0.00690
+Snapshot salvato: CVQVAE/results/epoch_11.png
+--- Epoch 12/100 ---
+   Batch 500 | Loss: 0.0075 | Recon: 0.0023 | VQ: 0.0052
+   Batch 1000 | Loss: 0.0072 | Recon: 0.0021 | VQ: 0.0051
+   Batch 1500 | Loss: 0.0069 | Recon: 0.0021 | VQ: 0.0047
+Epoch 12 completata. Avg Loss: 0.00686
+Snapshot salvato: CVQVAE/results/epoch_12.png
+--- Epoch 13/100 ---
+   Batch 500 | Loss: 0.0069 | Recon: 0.0019 | VQ: 0.0050
+   Batch 1000 | Loss: 0.0074 | Recon: 0.0023 | VQ: 0.0051
+   Batch 1500 | Loss: 0.0062 | Recon: 0.0018 | VQ: 0.0044
+Epoch 13 completata. Avg Loss: 0.00678
+Snapshot salvato: CVQVAE/results/epoch_13.png
+--- Epoch 14/100 ---
+   Batch 500 | Loss: 0.0066 | Recon: 0.0019 | VQ: 0.0047
+   Batch 1000 | Loss: 0.0067 | Recon: 0.0020 | VQ: 0.0047
+   Batch 1500 | Loss: 0.0068 | Recon: 0.0019 | VQ: 0.0049
+Epoch 14 completata. Avg Loss: 0.00673
+Snapshot salvato: CVQVAE/results/epoch_14.png
+--- Epoch 15/100 ---
+   Batch 500 | Loss: 0.0065 | Recon: 0.0019 | VQ: 0.0046
+   Batch 1000 | Loss: 0.0065 | Recon: 0.0019 | VQ: 0.0047
+   Batch 1500 | Loss: 0.0069 | Recon: 0.0020 | VQ: 0.0049
+Epoch 15 completata. Avg Loss: 0.00672
+Snapshot salvato: CVQVAE/results/epoch_15.png
+--- Epoch 16/100 ---
+   Batch 500 | Loss: 0.0068 | Recon: 0.0021 | VQ: 0.0048
+   Batch 1000 | Loss: 0.0065 | Recon: 0.0019 | VQ: 0.0046
+   Batch 1500 | Loss: 0.0068 | Recon: 0.0019 | VQ: 0.0049
+Epoch 16 completata. Avg Loss: 0.00666
+Snapshot salvato: CVQVAE/results/epoch_16.png
+--- Epoch 17/100 ---
+   Batch 500 | Loss: 0.0065 | Recon: 0.0018 | VQ: 0.0048
+   Batch 1000 | Loss: 0.0068 | Recon: 0.0021 | VQ: 0.0047
+   Batch 1500 | Loss: 0.0065 | Recon: 0.0021 | VQ: 0.0044
+Epoch 17 completata. Avg Loss: 0.00653
+Snapshot salvato: CVQVAE/results/epoch_17.png
+--- Epoch 18/100 ---
+   Batch 500 | Loss: 0.0063 | Recon: 0.0019 | VQ: 0.0044
+   Batch 1000 | Loss: 0.0069 | Recon: 0.0018 | VQ: 0.0051
+   Batch 1500 | Loss: 0.0061 | Recon: 0.0019 | VQ: 0.0042
+Epoch 18 completata. Avg Loss: 0.00649
+Snapshot salvato: CVQVAE/results/epoch_18.png
+--- Epoch 19/100 ---
+   Batch 500 | Loss: 0.0065 | Recon: 0.0020 | VQ: 0.0045
+   Batch 1000 | Loss: 0.0076 | Recon: 0.0020 | VQ: 0.0056
+   Batch 1500 | Loss: 0.0061 | Recon: 0.0018 | VQ: 0.0043
+Epoch 19 completata. Avg Loss: 0.00639
+Snapshot salvato: CVQVAE/results/epoch_19.png
+--- Epoch 20/100 ---
+   Batch 500 | Loss: 0.0062 | Recon: 0.0019 | VQ: 0.0043
+   Batch 1000 | Loss: 0.0083 | Recon: 0.0019 | VQ: 0.0064
+   Batch 1500 | Loss: 0.0069 | Recon: 0.0018 | VQ: 0.0050
+Epoch 20 completata. Avg Loss: 0.00633
+Snapshot salvato: CVQVAE/results/epoch_20.png
+--- Epoch 21/100 ---
+   Batch 500 | Loss: 0.0074 | Recon: 0.0019 | VQ: 0.0054
+   Batch 1000 | Loss: 0.0059 | Recon: 0.0017 | VQ: 0.0042
+   Batch 1500 | Loss: 0.0059 | Recon: 0.0018 | VQ: 0.0041
+Epoch 21 completata. Avg Loss: 0.00623
+Snapshot salvato: CVQVAE/results/epoch_21.png
+--- Epoch 22/100 ---
+   Batch 500 | Loss: 0.0062 | Recon: 0.0020 | VQ: 0.0042
+   Batch 1000 | Loss: 0.0059 | Recon: 0.0018 | VQ: 0.0041
+   Batch 1500 | Loss: 0.0059 | Recon: 0.0018 | VQ: 0.0041
+Epoch 22 completata. Avg Loss: 0.00616
+Snapshot salvato: CVQVAE/results/epoch_22.png
+--- Epoch 23/100 ---
+   Batch 500 | Loss: 0.0057 | Recon: 0.0016 | VQ: 0.0041
+   Batch 1000 | Loss: 0.0056 | Recon: 0.0017 | VQ: 0.0039
+   Batch 1500 | Loss: 0.0058 | Recon: 0.0018 | VQ: 0.0040
+Epoch 23 completata. Avg Loss: 0.00609
+Snapshot salvato: CVQVAE/results/epoch_23.png
+--- Epoch 24/100 ---
+   Batch 500 | Loss: 0.0059 | Recon: 0.0018 | VQ: 0.0041
+   Batch 1000 | Loss: 0.0066 | Recon: 0.0020 | VQ: 0.0045
+   Batch 1500 | Loss: 0.0056 | Recon: 0.0017 | VQ: 0.0039
+Epoch 24 completata. Avg Loss: 0.00602
+Snapshot salvato: CVQVAE/results/epoch_24.png
+--- Epoch 25/100 ---
+   Batch 500 | Loss: 0.0062 | Recon: 0.0017 | VQ: 0.0045
+   Batch 1000 | Loss: 0.0058 | Recon: 0.0017 | VQ: 0.0040
+   Batch 1500 | Loss: 0.0057 | Recon: 0.0018 | VQ: 0.0040
+Epoch 25 completata. Avg Loss: 0.00596
+Snapshot salvato: CVQVAE/results/epoch_25.png
+--- Epoch 26/100 ---
+   Batch 500 | Loss: 0.0056 | Recon: 0.0017 | VQ: 0.0039
+   Batch 1000 | Loss: 0.0061 | Recon: 0.0017 | VQ: 0.0044
+   Batch 1500 | Loss: 0.0060 | Recon: 0.0018 | VQ: 0.0042
+Epoch 26 completata. Avg Loss: 0.00597
+Snapshot salvato: CVQVAE/results/epoch_26.png
+--- Epoch 27/100 ---
+   Batch 500 | Loss: 0.0056 | Recon: 0.0017 | VQ: 0.0040
+   Batch 1000 | Loss: 0.0058 | Recon: 0.0018 | VQ: 0.0040
+   Batch 1500 | Loss: 0.0057 | Recon: 0.0017 | VQ: 0.0040
+Epoch 27 completata. Avg Loss: 0.00589
+Snapshot salvato: CVQVAE/results/epoch_27.png
+--- Epoch 28/100 ---
+   Batch 500 | Loss: 0.0055 | Recon: 0.0017 | VQ: 0.0038
+   Batch 1000 | Loss: 0.0069 | Recon: 0.0017 | VQ: 0.0052
+   Batch 1500 | Loss: 0.0057 | Recon: 0.0017 | VQ: 0.0040
+Epoch 28 completata. Avg Loss: 0.00578
+Snapshot salvato: CVQVAE/results/epoch_28.png
+--- Epoch 29/100 ---
+   Batch 500 | Loss: 0.0058 | Recon: 0.0018 | VQ: 0.0041
+   Batch 1000 | Loss: 0.0054 | Recon: 0.0016 | VQ: 0.0037
+   Batch 1500 | Loss: 0.0061 | Recon: 0.0018 | VQ: 0.0043
+Epoch 29 completata. Avg Loss: 0.00571
+Snapshot salvato: CVQVAE/results/epoch_29.png
+--- Epoch 30/100 ---
+   Batch 500 | Loss: 0.0057 | Recon: 0.0017 | VQ: 0.0040
+   Batch 1000 | Loss: 0.0057 | Recon: 0.0018 | VQ: 0.0039
+   Batch 1500 | Loss: 0.0055 | Recon: 0.0017 | VQ: 0.0038
+Epoch 30 completata. Avg Loss: 0.00564
+Snapshot salvato: CVQVAE/results/epoch_30.png
+--- Epoch 31/100 ---
+   Batch 500 | Loss: 0.0056 | Recon: 0.0017 | VQ: 0.0039
+   Batch 1000 | Loss: 0.0052 | Recon: 0.0016 | VQ: 0.0037
+   Batch 1500 | Loss: 0.0056 | Recon: 0.0017 | VQ: 0.0039
+Epoch 31 completata. Avg Loss: 0.00561
+Snapshot salvato: CVQVAE/results/epoch_31.png
+--- Epoch 32/100 ---
+   Batch 500 | Loss: 0.0056 | Recon: 0.0018 | VQ: 0.0038
+   Batch 1000 | Loss: 0.0057 | Recon: 0.0018 | VQ: 0.0039
+   Batch 1500 | Loss: 0.0058 | Recon: 0.0017 | VQ: 0.0041
+Epoch 32 completata. Avg Loss: 0.00555
+Snapshot salvato: CVQVAE/results/epoch_32.png
+--- Epoch 33/100 ---
+   Batch 500 | Loss: 0.0051 | Recon: 0.0015 | VQ: 0.0036
+   Batch 1000 | Loss: 0.0053 | Recon: 0.0016 | VQ: 0.0037
+   Batch 1500 | Loss: 0.0052 | Recon: 0.0016 | VQ: 0.0036
+Epoch 33 completata. Avg Loss: 0.00549
+Snapshot salvato: CVQVAE/results/epoch_33.png
+--- Epoch 34/100 ---
+   Batch 500 | Loss: 0.0054 | Recon: 0.0016 | VQ: 0.0038
+   Batch 1000 | Loss: 0.0054 | Recon: 0.0017 | VQ: 0.0037
+   Batch 1500 | Loss: 0.0057 | Recon: 0.0016 | VQ: 0.0041
+Epoch 34 completata. Avg Loss: 0.00548
+Snapshot salvato: CVQVAE/results/epoch_34.png
+--- Epoch 35/100 ---
+   Batch 500 | Loss: 0.0055 | Recon: 0.0017 | VQ: 0.0038
+   Batch 1000 | Loss: 0.0059 | Recon: 0.0017 | VQ: 0.0042
+   Batch 1500 | Loss: 0.0060 | Recon: 0.0017 | VQ: 0.0043
+Epoch 35 completata. Avg Loss: 0.00542
+Snapshot salvato: CVQVAE/results/epoch_35.png
+--- Epoch 36/100 ---
+   Batch 500 | Loss: 0.0054 | Recon: 0.0016 | VQ: 0.0038
+   Batch 1000 | Loss: 0.0053 | Recon: 0.0016 | VQ: 0.0038
+   Batch 1500 | Loss: 0.0055 | Recon: 0.0016 | VQ: 0.0039
+Epoch 36 completata. Avg Loss: 0.00533
+Snapshot salvato: CVQVAE/results/epoch_36.png
+--- Epoch 37/100 ---
+   Batch 500 | Loss: 0.0051 | Recon: 0.0016 | VQ: 0.0035
+   Batch 1000 | Loss: 0.0053 | Recon: 0.0017 | VQ: 0.0036
+   Batch 1500 | Loss: 0.0051 | Recon: 0.0015 | VQ: 0.0036
+Epoch 37 completata. Avg Loss: 0.00530
+Snapshot salvato: CVQVAE/results/epoch_37.png
+--- Epoch 38/100 ---
+   Batch 500 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1000 | Loss: 0.0052 | Recon: 0.0015 | VQ: 0.0036
+   Batch 1500 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0034
+Epoch 38 completata. Avg Loss: 0.00523
+Snapshot salvato: CVQVAE/results/epoch_38.png
+--- Epoch 39/100 ---
+   Batch 500 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0034
+   Batch 1000 | Loss: 0.0051 | Recon: 0.0015 | VQ: 0.0036
+   Batch 1500 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0035
+Epoch 39 completata. Avg Loss: 0.00514
+Snapshot salvato: CVQVAE/results/epoch_39.png
+--- Epoch 40/100 ---
+   Batch 500 | Loss: 0.0051 | Recon: 0.0016 | VQ: 0.0035
+   Batch 1000 | Loss: 0.0051 | Recon: 0.0015 | VQ: 0.0036
+   Batch 1500 | Loss: 0.0057 | Recon: 0.0016 | VQ: 0.0042
+Epoch 40 completata. Avg Loss: 0.00511
+Snapshot salvato: CVQVAE/results/epoch_40.png
+--- Epoch 41/100 ---
+   Batch 500 | Loss: 0.0048 | Recon: 0.0015 | VQ: 0.0033
+   Batch 1000 | Loss: 0.0056 | Recon: 0.0018 | VQ: 0.0038
+   Batch 1500 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0034
+Epoch 41 completata. Avg Loss: 0.00510
+Snapshot salvato: CVQVAE/results/epoch_41.png
+--- Epoch 42/100 ---
+   Batch 500 | Loss: 0.0053 | Recon: 0.0016 | VQ: 0.0037
+   Batch 1000 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0051 | Recon: 0.0016 | VQ: 0.0035
+Epoch 42 completata. Avg Loss: 0.00510
+Snapshot salvato: CVQVAE/results/epoch_42.png
+--- Epoch 43/100 ---
+   Batch 500 | Loss: 0.0052 | Recon: 0.0015 | VQ: 0.0037
+   Batch 1000 | Loss: 0.0049 | Recon: 0.0014 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0051 | Recon: 0.0015 | VQ: 0.0036
+Epoch 43 completata. Avg Loss: 0.00503
+Snapshot salvato: CVQVAE/results/epoch_43.png
+--- Epoch 44/100 ---
+   Batch 500 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1000 | Loss: 0.0053 | Recon: 0.0016 | VQ: 0.0037
+   Batch 1500 | Loss: 0.0051 | Recon: 0.0015 | VQ: 0.0036
+Epoch 44 completata. Avg Loss: 0.00502
+Snapshot salvato: CVQVAE/results/epoch_44.png
+--- Epoch 45/100 ---
+   Batch 500 | Loss: 0.0054 | Recon: 0.0016 | VQ: 0.0038
+   Batch 1000 | Loss: 0.0048 | Recon: 0.0015 | VQ: 0.0032
+   Batch 1500 | Loss: 0.0047 | Recon: 0.0014 | VQ: 0.0033
+Epoch 45 completata. Avg Loss: 0.00498
+Snapshot salvato: CVQVAE/results/epoch_45.png
+--- Epoch 46/100 ---
+   Batch 500 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0034
+   Batch 1000 | Loss: 0.0052 | Recon: 0.0015 | VQ: 0.0036
+   Batch 1500 | Loss: 0.0052 | Recon: 0.0015 | VQ: 0.0037
+Epoch 46 completata. Avg Loss: 0.00499
+Snapshot salvato: CVQVAE/results/epoch_46.png
+--- Epoch 47/100 ---
+   Batch 500 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1000 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0052 | Recon: 0.0015 | VQ: 0.0037
+Epoch 47 completata. Avg Loss: 0.00492
+Snapshot salvato: CVQVAE/results/epoch_47.png
+--- Epoch 48/100 ---
+   Batch 500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0047 | Recon: 0.0014 | VQ: 0.0033
+Epoch 48 completata. Avg Loss: 0.00485
+Snapshot salvato: CVQVAE/results/epoch_48.png
+--- Epoch 49/100 ---
+   Batch 500 | Loss: 0.0048 | Recon: 0.0015 | VQ: 0.0034
+   Batch 1000 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0049 | Recon: 0.0014 | VQ: 0.0034
+Epoch 49 completata. Avg Loss: 0.00484
+Snapshot salvato: CVQVAE/results/epoch_49.png
+--- Epoch 50/100 ---
+   Batch 500 | Loss: 0.0047 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0048 | Recon: 0.0014 | VQ: 0.0034
+   Batch 1500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0031
+Epoch 50 completata. Avg Loss: 0.00479
+Snapshot salvato: CVQVAE/results/epoch_50.png
+--- Epoch 51/100 ---
+   Batch 500 | Loss: 0.0047 | Recon: 0.0015 | VQ: 0.0033
+   Batch 1000 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+Epoch 51 completata. Avg Loss: 0.00474
+Snapshot salvato: CVQVAE/results/epoch_51.png
+--- Epoch 52/100 ---
+   Batch 500 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1000 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0013 | VQ: 0.0032
+Epoch 52 completata. Avg Loss: 0.00470
+Snapshot salvato: CVQVAE/results/epoch_52.png
+--- Epoch 53/100 ---
+   Batch 500 | Loss: 0.0047 | Recon: 0.0015 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0048 | Recon: 0.0014 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0053 | Recon: 0.0016 | VQ: 0.0037
+Epoch 53 completata. Avg Loss: 0.00464
+Snapshot salvato: CVQVAE/results/epoch_53.png
+--- Epoch 54/100 ---
+   Batch 500 | Loss: 0.0047 | Recon: 0.0015 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1500 | Loss: 0.0049 | Recon: 0.0015 | VQ: 0.0034
+Epoch 54 completata. Avg Loss: 0.00459
+Snapshot salvato: CVQVAE/results/epoch_54.png
+--- Epoch 55/100 ---
+   Batch 500 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1000 | Loss: 0.0044 | Recon: 0.0013 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+Epoch 55 completata. Avg Loss: 0.00457
+Snapshot salvato: CVQVAE/results/epoch_55.png
+--- Epoch 56/100 ---
+   Batch 500 | Loss: 0.0045 | Recon: 0.0015 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0013 | VQ: 0.0031
+Epoch 56 completata. Avg Loss: 0.00452
+Snapshot salvato: CVQVAE/results/epoch_56.png
+--- Epoch 57/100 ---
+   Batch 500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+   Batch 1500 | Loss: 0.0050 | Recon: 0.0015 | VQ: 0.0035
+Epoch 57 completata. Avg Loss: 0.00447
+Snapshot salvato: CVQVAE/results/epoch_57.png
+--- Epoch 58/100 ---
+   Batch 500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0046 | Recon: 0.0015 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+Epoch 58 completata. Avg Loss: 0.00447
+Snapshot salvato: CVQVAE/results/epoch_58.png
+--- Epoch 59/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0028
+   Batch 1000 | Loss: 0.0047 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1500 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+Epoch 59 completata. Avg Loss: 0.00446
+Snapshot salvato: CVQVAE/results/epoch_59.png
+--- Epoch 60/100 ---
+   Batch 500 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+Epoch 60 completata. Avg Loss: 0.00443
+Snapshot salvato: CVQVAE/results/epoch_60.png
+--- Epoch 61/100 ---
+   Batch 500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0029
+Epoch 61 completata. Avg Loss: 0.00440
+Snapshot salvato: CVQVAE/results/epoch_61.png
+--- Epoch 62/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0030
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0029
+Epoch 62 completata. Avg Loss: 0.00437
+Snapshot salvato: CVQVAE/results/epoch_62.png
+--- Epoch 63/100 ---
+   Batch 500 | Loss: 0.0048 | Recon: 0.0015 | VQ: 0.0033
+   Batch 1000 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0013 | VQ: 0.0031
+Epoch 63 completata. Avg Loss: 0.00437
+Snapshot salvato: CVQVAE/results/epoch_63.png
+--- Epoch 64/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0027
+Epoch 64 completata. Avg Loss: 0.00434
+Snapshot salvato: CVQVAE/results/epoch_64.png
+--- Epoch 65/100 ---
+   Batch 500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0028
+Epoch 65 completata. Avg Loss: 0.00430
+Snapshot salvato: CVQVAE/results/epoch_65.png
+--- Epoch 66/100 ---
+   Batch 500 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0030
+Epoch 66 completata. Avg Loss: 0.00430
+Snapshot salvato: CVQVAE/results/epoch_66.png
+--- Epoch 67/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0014 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0044 | Recon: 0.0013 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0029
+Epoch 67 completata. Avg Loss: 0.00429
+Snapshot salvato: CVQVAE/results/epoch_67.png
+--- Epoch 68/100 ---
+   Batch 500 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+Epoch 68 completata. Avg Loss: 0.00428
+Snapshot salvato: CVQVAE/results/epoch_68.png
+--- Epoch 69/100 ---
+   Batch 500 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0045 | Recon: 0.0015 | VQ: 0.0030
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0028
+Epoch 69 completata. Avg Loss: 0.00426
+Snapshot salvato: CVQVAE/results/epoch_69.png
+--- Epoch 70/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0031
+Epoch 70 completata. Avg Loss: 0.00425
+Snapshot salvato: CVQVAE/results/epoch_70.png
+--- Epoch 71/100 ---
+   Batch 500 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0046 | Recon: 0.0015 | VQ: 0.0031
+Epoch 71 completata. Avg Loss: 0.00423
+Snapshot salvato: CVQVAE/results/epoch_71.png
+--- Epoch 72/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0028
+Epoch 72 completata. Avg Loss: 0.00423
+Snapshot salvato: CVQVAE/results/epoch_72.png
+--- Epoch 73/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+Epoch 73 completata. Avg Loss: 0.00422
+Snapshot salvato: CVQVAE/results/epoch_73.png
+--- Epoch 74/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+Epoch 74 completata. Avg Loss: 0.00421
+Snapshot salvato: CVQVAE/results/epoch_74.png
+--- Epoch 75/100 ---
+   Batch 500 | Loss: 0.0046 | Recon: 0.0015 | VQ: 0.0031
+   Batch 1000 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+Epoch 75 completata. Avg Loss: 0.00419
+Snapshot salvato: CVQVAE/results/epoch_75.png
+--- Epoch 76/100 ---
+   Batch 500 | Loss: 0.0045 | Recon: 0.0015 | VQ: 0.0031
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0041 | Recon: 0.0014 | VQ: 0.0028
+Epoch 76 completata. Avg Loss: 0.00417
+Snapshot salvato: CVQVAE/results/epoch_76.png
+--- Epoch 77/100 ---
+   Batch 500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0028
+Epoch 77 completata. Avg Loss: 0.00418
+Snapshot salvato: CVQVAE/results/epoch_77.png
+--- Epoch 78/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0028
+Epoch 78 completata. Avg Loss: 0.00419
+Snapshot salvato: CVQVAE/results/epoch_78.png
+--- Epoch 79/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1000 | Loss: 0.0047 | Recon: 0.0013 | VQ: 0.0033
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+Epoch 79 completata. Avg Loss: 0.00419
+Snapshot salvato: CVQVAE/results/epoch_79.png
+--- Epoch 80/100 ---
+   Batch 500 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+Epoch 80 completata. Avg Loss: 0.00418
+Snapshot salvato: CVQVAE/results/epoch_80.png
+--- Epoch 81/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0026
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+Epoch 81 completata. Avg Loss: 0.00414
+Snapshot salvato: CVQVAE/results/epoch_81.png
+--- Epoch 82/100 ---
+   Batch 500 | Loss: 0.0046 | Recon: 0.0015 | VQ: 0.0031
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0028
+Epoch 82 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_82.png
+--- Epoch 83/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0026
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0047 | Recon: 0.0014 | VQ: 0.0034
+Epoch 83 completata. Avg Loss: 0.00414
+Snapshot salvato: CVQVAE/results/epoch_83.png
+--- Epoch 84/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0026
+   Batch 1000 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+Epoch 84 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_84.png
+--- Epoch 85/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0015 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+Epoch 85 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_85.png
+--- Epoch 86/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1000 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0026
+Epoch 86 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_86.png
+--- Epoch 87/100 ---
+   Batch 500 | Loss: 0.0038 | Recon: 0.0012 | VQ: 0.0026
+   Batch 1000 | Loss: 0.0037 | Recon: 0.0012 | VQ: 0.0026
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0030
+Epoch 87 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_87.png
+--- Epoch 88/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0030
+   Batch 1500 | Loss: 0.0046 | Recon: 0.0014 | VQ: 0.0032
+Epoch 88 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_88.png
+--- Epoch 89/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0026
+   Batch 1000 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0030
+   Batch 1500 | Loss: 0.0038 | Recon: 0.0012 | VQ: 0.0026
+Epoch 89 completata. Avg Loss: 0.00413
+Snapshot salvato: CVQVAE/results/epoch_89.png
+--- Epoch 90/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0044 | Recon: 0.0013 | VQ: 0.0031
+Epoch 90 completata. Avg Loss: 0.00411
+Snapshot salvato: CVQVAE/results/epoch_90.png
+--- Epoch 91/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1000 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0029
+Epoch 91 completata. Avg Loss: 0.00411
+Snapshot salvato: CVQVAE/results/epoch_91.png
+--- Epoch 92/100 ---
+   Batch 500 | Loss: 0.0044 | Recon: 0.0014 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0038 | Recon: 0.0012 | VQ: 0.0026
+   Batch 1500 | Loss: 0.0038 | Recon: 0.0012 | VQ: 0.0026
+Epoch 92 completata. Avg Loss: 0.00410
+Snapshot salvato: CVQVAE/results/epoch_92.png
+--- Epoch 93/100 ---
+   Batch 500 | Loss: 0.0045 | Recon: 0.0014 | VQ: 0.0031
+   Batch 1000 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+Epoch 93 completata. Avg Loss: 0.00410
+Snapshot salvato: CVQVAE/results/epoch_93.png
+--- Epoch 94/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0040 | Recon: 0.0012 | VQ: 0.0027
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0030
+Epoch 94 completata. Avg Loss: 0.00410
+Snapshot salvato: CVQVAE/results/epoch_94.png
+--- Epoch 95/100 ---
+   Batch 500 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0048 | Recon: 0.0014 | VQ: 0.0034
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+Epoch 95 completata. Avg Loss: 0.00408
+Snapshot salvato: CVQVAE/results/epoch_95.png
+--- Epoch 96/100 ---
+   Batch 500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0043 | Recon: 0.0014 | VQ: 0.0029
+Epoch 96 completata. Avg Loss: 0.00407
+Snapshot salvato: CVQVAE/results/epoch_96.png
+--- Epoch 97/100 ---
+   Batch 500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+   Batch 1000 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1500 | Loss: 0.0040 | Recon: 0.0012 | VQ: 0.0028
+Epoch 97 completata. Avg Loss: 0.00405
+Snapshot salvato: CVQVAE/results/epoch_97.png
+--- Epoch 98/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0012 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0029
+Epoch 98 completata. Avg Loss: 0.00404
+Snapshot salvato: CVQVAE/results/epoch_98.png
+--- Epoch 99/100 ---
+   Batch 500 | Loss: 0.0039 | Recon: 0.0012 | VQ: 0.0027
+   Batch 1000 | Loss: 0.0042 | Recon: 0.0014 | VQ: 0.0029
+   Batch 1500 | Loss: 0.0041 | Recon: 0.0013 | VQ: 0.0028
+Epoch 99 completata. Avg Loss: 0.00403
+Snapshot salvato: CVQVAE/results/epoch_99.png
+--- Epoch 100/100 ---
+   Batch 500 | Loss: 0.0043 | Recon: 0.0013 | VQ: 0.0030
+   Batch 1000 | Loss: 0.0040 | Recon: 0.0013 | VQ: 0.0027
+   Batch 1500 | Loss: 0.0042 | Recon: 0.0013 | VQ: 0.0029
+Epoch 100 completata. Avg Loss: 0.00402
+Snapshot salvato: CVQVAE/results/epoch_100.png
+
+--- FINE SCRIPT CVQ-VAE ---
