@@ -6,7 +6,7 @@ from dataset import CelebA, get_transform
 from model import VQVAE, ConditionalPixelCNN
 from utils import save_reconstructions, get_attributes_batch
 from config import *
-import tqdm
+from tqdm import tqdm
 
 def train_vqvae():
     os.makedirs(CHECKPOINT_DIR, exist_ok=True)
@@ -26,7 +26,7 @@ def train_vqvae():
         total_recon_loss = 0
         total_vq_loss = 0
 
-        loop = tqdm(enumerate(loader), total=len(loader), leave=True)
+        loop = tqdm(loader, leave=True)
         loop.set_description(f"VQ-VAE Epoch [{epoch+1}/{EPOCHS_VQVAE}]")
 
         for batch_idx, (images, _) in enumerate(loop):
@@ -76,7 +76,7 @@ def train_pixelcnn(vqvae_model):
         pixelcnn.train()
         total_loss = 0
 
-        loop = tqdm(enumerate(loader), total=len(loader), leave=True)
+        loop = tqdm(loader, leave=True)
         loop.set_description(f"PixelCNN Epoch [{epoch+1}/{EPOCHS_PIXELCNN}]")
         
         for batch_idx, (images, attrs) in enumerate(loop):
