@@ -52,4 +52,4 @@ else:
     print(f"ERRORE: Il file {checkpoint_path} non esiste.")
 
 for i in range(1, 6):
-    save_results(g_model, DEVICE, epoch=i, results_dir='test_results')
+    save_results(g_model, DEVICE, epoch=i, results_dir='generated_samples')
