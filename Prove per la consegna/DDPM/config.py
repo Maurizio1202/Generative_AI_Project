@@ -1,7 +1,7 @@
 import torch
 import os
 
-# Configurazioni generali
+# Configurazioni generali 
 DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 if torch.backends.mps.is_available():
     DEVICE = 'mps'

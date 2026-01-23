@@ -2,9 +2,12 @@ import torch
 import matplotlib.pyplot as plt
 import os
 from model import CVAE
-from config import *
+from config import OUTPUT_DIR, DEVICE, LATENT_SIZE, CVAE_PATH
 
 def generate_images(model_path, attributes_list):
+
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
     model = CVAE().to(DEVICE)
     model.load_state_dict(torch.load(model_path, map_location=DEVICE))
     model.eval()

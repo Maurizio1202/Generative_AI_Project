@@ -5,7 +5,7 @@ from torch.utils.data import DataLoader
 from dataset import CelebA, get_transform
 from model import CVAE
 from utils import save_reconstructions, get_attributes_batch
-from config import *
+from config import CHECKPOINT_DIR, RESULTS_DIR, ROOT_DIR, DEVICE, BATCH_SIZE, LR_CVAE, EPOCHS_CVAE, NUM_WORKERS, CVAE_PATH
 
 def vae_loss_function(recon_x, x, mu, logvar):
     BCE = F.binary_cross_entropy(recon_x, x, reduction='sum')
@@ -13,6 +13,10 @@ def vae_loss_function(recon_x, x, mu, logvar):
     return BCE + KLD
 
 def train_cvae():
+
+    os.makedirs(CHECKPOINT_DIR, exist_ok=True)
+    os.makedirs(RESULTS_DIR, exist_ok=True)
+
     dataset = CelebA(ROOT_DIR, get_transform())
     loader = DataLoader(dataset, batch_size=BATCH_SIZE, shuffle=True, num_workers=NUM_WORKERS)
     
@@ -48,7 +52,7 @@ def train_cvae():
             checkpoint_name = f"cvae_epoch_{epoch+1}.pt"
             checkpoint_path = os.path.join(CHECKPOINT_DIR, checkpoint_name)
             torch.save(model.state_dict(), checkpoint_path)
-            print(f"---> Checkpoint salvato: {checkpoint_path}")
+            print(f"Checkpoint salvato: {checkpoint_path}")
 
         torch.save(model.state_dict(), CVAE_PATH)
 
