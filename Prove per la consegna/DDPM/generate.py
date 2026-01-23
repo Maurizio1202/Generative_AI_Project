@@ -83,7 +83,7 @@ def generate():
             ax.set_title(label_keys[idx].replace("_", " "), fontsize=8)
             ax.axis('off')
         
-        save_name = os.path.join(OUTPUT_DIR, f"grid_generation_{i+1}.png")
+        save_name = os.path.join(OUTPUT_DIR, f"test_result_{i+1}.png")
         plt.tight_layout()
         plt.subplots_adjust(top=0.92)
         plt.savefig(save_name)
