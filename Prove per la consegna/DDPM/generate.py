@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import os
 from model import Network
 from utils import CosineNoiseSchedule, LinearNoiseSchedule, ddim_step
-from config import DEVICE, CHECKPOINT_PATH, OUTPUT_DIR, IMAGE_SHAPE, NUM_STEPS, DDIM_STEPS, GUIDANCE_SCALE, RESCALE_PHI, NUM_VARIATIONS
+from config import DEVICE, CHECKPOINT_PATH, OUTPUT_DIR, IMAGE_SHAPE, NUM_STEPS, DDIM_STEPS, GUIDANCE_SCALE, RESCALE_PHI
 
 def generate():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -35,24 +35,25 @@ def generate():
         "Uomo_Serio_Giovane":   [ 1, -1,  1]
     }
     
-    # Sequenza temporale per DDIM
+    label_keys = list(labels_map.keys())
+    label_values = list(labels_map.values())
+    batch_size = len(label_values)
+    
     tau = list(range(0, NUM_STEPS, NUM_STEPS // DDIM_STEPS))
     
-    print(f"Inizio generazione")
+    print(f"Inizio generazione di 5 griglie...")
 
-    for label_name, label_values in labels_map.items():
-        
-        cond_batch = torch.tensor([label_values] * NUM_VARIATIONS).float().to(DEVICE)
+    for i in range(5):
+        cond_batch = torch.tensor(label_values).float().to(DEVICE)
         cond0_batch = torch.zeros_like(cond_batch)
         
-        # Rumore iniziale diverso per ogni variante
-        z = torch.randn(NUM_VARIATIONS, *IMAGE_SHAPE, device=DEVICE)
+        z = torch.randn(batch_size, *IMAGE_SHAPE, device=DEVICE)
         
         with torch.no_grad():
             for kt in reversed(range(len(tau))):
                 tau_curr = tau[kt]
                 tau_prev = tau[kt-1] if kt > 0 else -1
-                t = torch.tensor(tau_curr).view(1).expand(NUM_VARIATIONS).to(DEVICE)
+                t = torch.tensor(tau_curr).view(1).expand(batch_size).to(DEVICE)
 
                 with torch.amp.autocast('cuda'):
                     eps_cond = model(z, t, cond_batch)
@@ -74,21 +75,23 @@ def generate():
         z = (z + 1) / 2
         z = z.clamp(0, 1).cpu()
 
-        fig, axes = plt.subplots(2, 2, figsize=(8, 8))
-        fig.suptitle(label_name.replace("_", " "), fontsize=16)
+        fig, axes = plt.subplots(2, 4, figsize=(16, 8))
+        fig.suptitle(f"Generazione {i+1}", fontsize=16)
         
-        for i, ax in enumerate(axes.flat):
-            ax.imshow(z[i].permute(1, 2, 0))
+        for idx, ax in enumerate(axes.flat):
+            ax.imshow(z[idx].permute(1, 2, 0))
+            ax.set_title(label_keys[idx].replace("_", " "), fontsize=8)
             ax.axis('off')
         
-        save_name = os.path.join(OUTPUT_DIR, f"{label_name}.png")
+        save_name = os.path.join(OUTPUT_DIR, f"grid_generation_{i+1}.png")
         plt.tight_layout()
-        plt.subplots_adjust(top=0.92) 
+        plt.subplots_adjust(top=0.92)
         plt.savefig(save_name)
         plt.close()
         
+        print(f"Salvato {save_name}")
 
-    print(f"\nGenerazioni salvate in: {OUTPUT_DIR}")
+    print(f"\nTutte le generazioni salvate in: {OUTPUT_DIR}")
 
 if __name__ == "__main__":
     generate()
