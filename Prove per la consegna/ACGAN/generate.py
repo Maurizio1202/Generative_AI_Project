@@ -9,7 +9,7 @@ os.chdir(file_path)
 
 print(f"Nuova Working Directory impostata: {os.getcwd()}")
 
-def save_results(gen_model, device, repetitions, results_dir):
+def save_results(gen_model, device, repetition, results_dir):
     if not os.path.exists(results_dir):
         os.makedirs(results_dir, exist_ok=True)
         print(f"Cartella '{results_dir}' creata.")
@@ -33,7 +33,7 @@ def save_results(gen_model, device, repetitions, results_dir):
             plt.title(label_str)
             plt.axis('off')
         
-        filename = f"test_results_{repetitions}.png"
+        filename = f"test_results_{repetition}.png"
         save_path = os.path.join(results_dir, filename)
         plt.savefig(save_path)
         plt.close(fig)
@@ -52,4 +52,4 @@ else:
     print(f"ERRORE: Il file {checkpoint_path} non esiste.")
 
 for i in range(1, 6):
-    save_results(g_model, DEVICE, repetitions=i, results_dir='generated_samples')
+    save_results(g_model, DEVICE, repetition=i, results_dir='generated_samples')

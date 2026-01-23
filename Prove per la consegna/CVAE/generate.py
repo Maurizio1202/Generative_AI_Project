@@ -14,7 +14,7 @@ def generate_images(model_path, attributes_list):
 
     num_samples = len(attributes_list)
     
-    for i in range(6):
+    for repetition in range(1,6):
         with torch.no_grad():
             z = torch.randn(num_samples, LATENT_SIZE).to(DEVICE)
             cond = torch.tensor(attributes_list, dtype=torch.float32).to(DEVICE)
@@ -35,7 +35,7 @@ def generate_images(model_path, attributes_list):
             axes[i].axis('off')
         
         plt.tight_layout()
-        plt.savefig(os.path.join(OUTPUT_DIR, f"test_result_{i+1}.png"))
+        plt.savefig(os.path.join(OUTPUT_DIR, f"test_result_{repetition}.png"))
         plt.close()
     print(f"Immagini salvate in {OUTPUT_DIR}")
 
